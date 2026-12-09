@@ -1,5 +1,7 @@
 # ChatGPT 充值后换手机或电脑还能用吗？Plus / Pro 多设备使用教程
 
+> 新下单请使用新的第三方推广入口；已付款的旧订单、退款和售后仍按原订单通知处理，不要把旧订单号填到新站。
+
 很多国内用户开通 ChatGPT Plus 或 Pro 后，会遇到一个问题：
 
 **会员是不是跟设备绑定？换电脑、换手机之后还需要重新充值吗？**
@@ -10,7 +12,7 @@
 
 如果还没有完成 Plus、Pro 或 Codex 相关开通，可以参考：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 ---
 
@@ -64,7 +66,7 @@ OpenAI 也建议，遇到 Plus 状态不正确时，先确认使用的是购买�
 
 如果没有海外信用卡，不想研究虚拟卡、礼品卡等支付方式，可以查看国内自助开通方案：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 基本流程：
 
@@ -124,7 +126,7 @@ OpenAI 也建议，遇到 Plus 状态不正确时，先确认使用的是购买�
 
 查看当前方案：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 ---
 
@@ -277,6 +279,6 @@ ChatGPT Plus、Pro 充值完成以后，会员主要跟账号关联，而不是�
 
 国内 ChatGPT Plus、Pro、Codex 自助开通及订单查询：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 > 爱续费为第三方服务平台，并非 OpenAI 官方网站。具体套餐、价格、支付方式、处理时间和售后规则，请以网站实时页面说明为准。
